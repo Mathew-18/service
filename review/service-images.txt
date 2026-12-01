@@ -1,0 +1,84 @@
+Representative AI-generated images, stored under assets/images/services/. Each entry also has a -small.webp responsive variant.
+
+construction/lead.webp | Construction category lead and hero
+construction/individual-home-construction.webp | Detached family home facing a small planted forecourt
+construction/villa-construction.webp | Villa with a shaded veranda and garden
+construction/apartment-construction.webp | Stacked balconies on a residential apartment block
+construction/commercial-building-construction.webp | Street-facing commercial building with shopfront glazing
+construction/office-building-construction.webp | Glazed office frontage and entrance
+construction/foundations-and-civil-works.webp | Excavated base with foundation reinforcement
+construction/structural-frame-and-masonry.webp | Exposed concrete frame with brick infill walls
+construction/building-extensions.webp | New masonry meeting an existing exterior wall
+office/lead.webp | Office Infrastructure category lead and hero
+office/complete-office-fit-out.webp | Furnished open-plan office with integrated ceiling services
+office/workstation-and-open-office-setup.webp | Shared desk benches and circulation aisles
+office/reception-and-conference-room-setup.webp | Glazed conference room beside an office reception
+office/false-ceiling-and-lighting.webp | Suspended office ceiling with recessed lighting
+office/electrical-infrastructure.webp | Wall-mounted electrical distribution enclosure
+office/data-and-network-cabling.webp | Network rack with organized patch cables
+office/partition-installation.webp | Partition framing set out inside an office
+office/flooring-coordination.webp | Transition between two office floor finishes
+renovation/lead.webp | Renovation category lead and hero
+renovation/complete-home-renovation.webp | Existing house interior opened up for refurbishment
+renovation/office-renovation.webp | Office being reconfigured around existing columns
+renovation/commercial-space-renovation.webp | Retail interior undergoing refurbishment
+renovation/kitchen-renovation.webp | Kitchen cabinets and work surfaces being refitted
+renovation/bathroom-renovation.webp | Bathroom with tile work in progress
+renovation/flooring-and-ceiling-renovation.webp | Room with flooring and ceiling work in progress
+renovation/doors-windows-and-finish-upgrades.webp | Door and window frames being renewed
+renovation/building-restoration-and-structural-alterations.webp | Existing masonry building under restoration
+interiors/lead.webp | Interior Design category lead and hero
+interiors/residential-interior-design.webp | Furnished living room with wood finishes and natural light
+interiors/office-interior-design.webp | Workplace interior with desks and daylight
+interiors/commercial-interior-design.webp | Retail showroom with display lighting
+interiors/space-planning.webp | Physical scale model showing room and furniture layout
+interiors/modular-kitchen-design.webp | Fitted modular kitchen with countertop workspace
+interiors/wardrobe-and-built-in-storage-design.webp | Built-in wardrobe within a wall recess
+interiors/ceiling-and-lighting-design.webp | Layered lighting in a residential ceiling
+interiors/material-and-finish-selection.webp | Wood, stone and laminate finish samples
+carpentry/lead.webp | Carpentry category lead and hero
+carpentry/kitchen-cabinets.webp | Open cabinet drawers showing joinery and storage
+carpentry/wardrobes.webp | Full-height fitted timber wardrobe
+carpentry/built-in-storage-and-media-units.webp | Built-in media cabinet and wall shelving
+carpentry/custom-furniture.webp | Custom timber dining table
+carpentry/office-desks-and-workstations.webp | Wooden workstation with integrated drawers
+carpentry/doors-and-frames.webp | Detail of a timber door frame
+carpentry/bespoke-woodwork.webp | Curved wooden joinery with a shaped edge
+partitions/lead.webp | Partitions category lead and hero
+partitions/frameless-glass-partitions.webp | Clear frameless glass room divider
+partitions/aluminium-framed-glass-partitions.webp | Aluminium profiles framing glazed office panels
+partitions/sliding-glass-partitions.webp | Glazed sliding partition and track
+partitions/gypsum-board-partitions.webp | Board partition during installation
+partitions/acoustic-partition-systems.webp | Insulation inside a partition cavity
+partitions/demountable-modular-partitions.webp | Modular internal wall panels
+partitions/wooden-partitions.webp | Vertical timber slats dividing two spaces
+partitions/office-cubicle-partitions.webp | Low screens dividing office desks
+vinyl/lead.webp | Vinyl Flooring category lead and hero
+vinyl/vinyl-sheet-flooring.webp | Vinyl sheet being unrolled across a floor
+vinyl/glue-down-vinyl-planks.webp | Wood-look plank beside a prepared adhesive bed
+vinyl/luxury-vinyl-tiles-lvt.webp | Stone-look modular vinyl tiles
+vinyl/rigid-core-click-flooring-spc.webp | Interlocking edge of a rigid-core plank
+vinyl/commercial-vinyl-flooring.webp | Finished vinyl floor in a commercial passage
+vinyl/residential-vinyl-flooring.webp | Wood-look flooring in a residential room
+vinyl/substrate-preparation.webp | Subfloor being leveled before laying
+vinyl/flooring-edges-transitions-and-skirtings.webp | Finished threshold joining adjacent floor coverings
+vinyl/self-adhesive-vinyl-flooring.webp | Backing being peeled from a self-adhesive tile
+painting/lead.webp | Painting & Finishing category lead and hero
+painting/interior-wall-and-ceiling-painting.webp | Interior wall and ceiling with a fresh paint finish
+painting/exterior-painting.webp | Exterior wall under preparation beside scaffolding
+painting/office-painting.webp | Office room being prepared for painting
+painting/commercial-painting.webp | Retail interior with newly finished walls
+painting/wall-putty-and-surface-preparation.webp | Partially smoothed wall surface
+painting/primer-and-painting-systems.webp | Roller applying primer to a prepared wall
+painting/texture-painting.webp | Close view of a textured wall finish
+painting/decorative-and-metallic-finishes.webp | Reflective decorative metallic wall treatment
+painting/protective-and-waterproof-coatings.webp | Protective coating being applied to a terrace surface
+interiors/material-hardwood.webp | Stacked hardwood pieces showing their grain
+interiors/material-glass.webp | Polished edges of clear glass samples
+interiors/material-stone.webp | Contrasting stone surface samples
+interiors/material-vinyl.webp | Layers of wood-look vinyl planks
+interiors/material-veneer.webp | Layered veneer and laminate swatches
+interiors/material-gypsum.webp | Cut plasterboard showing its core
+interiors/material-acoustic.webp | Textile-faced acoustic panel samples
+interiors/material-hardware.webp | Cabinet hinges and drawer hardware
+directory/lead.webp | Studio worktable with a building model, plans and material samples

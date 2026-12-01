@@ -1,0 +1,8 @@
+/* All nine destinations stay reachable on short desktop and landscape screens. */
+@media (min-width: 992px) {
+  .dh-services #dh-service-links {
+    max-height: calc(100vh - 96px);
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+  }
+}

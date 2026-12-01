@@ -1,0 +1,330 @@
+{
+  "sections": {
+    "0": {
+      "texts": [
+        "15+ Years of Excellence in Chennai",
+        "Building Timeless",
+        "Spaces with",
+        "Precision",
+        "& Passion",
+        "Premium Office Infrastructure, Construction, Renovation & Interior Solutions — delivering quality projects on time with professionalism and excellence.",
+        "Get Free Quote",
+        "View Projects",
+        "15",
+        "+",
+        "Years Exp",
+        "250",
+        "+",
+        "Projects",
+        "100",
+        "%",
+        "Quality Commitment",
+        "250+",
+        "Projects Completed",
+        "4.9",
+        "Google Rating"
+      ],
+      "headings": [
+        "Building Timeless Spaces with Precision & Passion",
+        "15+",
+        "250+",
+        "100%",
+        "250+",
+        "4.9"
+      ]
+    },
+    "2": {
+      "texts": [
+        "0",
+        "+",
+        "Years Experience",
+        "0",
+        "+",
+        "Projects Done",
+        "0",
+        "%",
+        "Quality Commitment",
+        "0",
+        "+",
+        "Team Experts"
+      ],
+      "headings": [
+        "0+",
+        "0+",
+        "0%",
+        "0+"
+      ]
+    },
+    "3": {
+      "texts": [
+        "What We Do",
+        "Our Services",
+        "End-to-end construction and interior solutions under one roof.",
+        "01",
+        "Construction",
+        "Learn More",
+        "02",
+        "Office Infrastructure",
+        "Learn More",
+        "03",
+        "Renovation",
+        "Learn More",
+        "04",
+        "Interior Design",
+        "Learn More",
+        "05",
+        "Carpentry",
+        "Enquire",
+        "06",
+        "Partitions",
+        "Learn More",
+        "07",
+        "Vinyl Flooring",
+        "Learn More",
+        "08",
+        "Painting & Finishing",
+        "Learn More"
+      ],
+      "images": [
+        "assets/images/home/construction.webp",
+        "assets/images/home/office-infrastructure.webp",
+        "assets/images/home/renovation.webp",
+        "assets/images/home/interior-design.webp",
+        "assets/images/home/carpentry.webp",
+        "assets/images/home/partitions.webp",
+        "assets/images/home/vinyl-flooring.webp",
+        "assets/images/home/painting-finishing.webp"
+      ],
+      "headings": [
+        "Our Services",
+        "Construction",
+        "Office Infrastructure",
+        "Renovation",
+        "Interior Design",
+        "Carpentry",
+        "Partitions",
+        "Vinyl Flooring",
+        "Painting & Finishing"
+      ],
+      "reveals": [
+        "fade-up",
+        "fade-up",
+        "fade-up",
+        "fade-up",
+        "fade-up",
+        "fade-up",
+        "fade-up",
+        "fade-up",
+        "fade-up"
+      ]
+    },
+    "4": {
+      "texts": [
+        "Our Work",
+        "Recent Projects",
+        "The images below illustrate the project types shown.",
+        "Residential",
+        "Luxury Villa — OMR",
+        "Chennai",
+        "2024",
+        "Commercial",
+        "Tech Office — Tidel Park",
+        "Chennai",
+        "2024",
+        "Interior",
+        "3BHK Apartment — Pallavaram",
+        "Chennai",
+        "2023",
+        "View All Projects"
+      ],
+      "images": [
+        "assets/images/home/residence.webp",
+        "assets/images/home/workplace.webp",
+        "assets/images/home/interior.webp"
+      ]
+    },
+    "6": {
+      "texts": [
+        "Gallery · Illustrative images",
+        "Our Work in Pictures",
+        "All",
+        "False Ceiling",
+        "Interiors",
+        "Flooring",
+        "Gypsum Ceiling",
+        "Living Room",
+        "Vinyl Flooring",
+        "Bedroom Design",
+        "Cove Lighting",
+        "Wood Finish Floor"
+      ],
+      "images": [
+        "assets/images/home/ceiling.webp",
+        "assets/images/home/living.webp",
+        "assets/images/home/flooring.webp",
+        "assets/images/home/bedroom.webp",
+        "assets/images/home/cove.webp",
+        "assets/images/home/wood-finish.webp"
+      ]
+    },
+    "9": {
+      "texts": [
+        "Coverage",
+        "Areas We Serve",
+        "Proudly serving homes and businesses across four states.",
+        "Tamil Nadu",
+        "India",
+        "Kerala",
+        "India",
+        "Karnataka",
+        "India",
+        "Andhra Pradesh",
+        "India"
+      ],
+      "headings": [
+        "Areas We Serve",
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "reveals": [
+        "fade-up",
+        "zoom-in",
+        "zoom-in",
+        "zoom-in",
+        "zoom-in"
+      ]
+    },
+    "10": {
+      "texts": [
+        "FAQ",
+        "Common Questions",
+        "Can't find your answer? Call us — we're happy to help.",
+        "+91 90423 56696",
+        "What services does DH Construction offer?",
+        "DH Construction offers a wide range of solutions, including Construction, Office Infrastructure, Renovation, Interior Design, Carpentry, Partitions, Vinyl Flooring, and Painting & Finishing.",
+        "Do you provide free quotes and site visits?",
+        "Yes! Site visits, measurements and detailed itemised quotes are completely free within our service areas in and around Chennai.",
+        "Which areas do you serve?",
+        "We provide our services across Tamil Nadu, Kerala, Karnataka and Andhra Pradesh.",
+        "How long does a typical renovation take?",
+        "A standard 2BHK renovation takes 30–45 days, while single services like false ceiling or flooring take 5–10 days. We share a clear timeline before starting.",
+        "Do you offer warranty on your work?",
+        "Yes, we provide workmanship warranty on all projects along with manufacturer warranties on branded materials used."
+      ]
+    }
+  },
+  "counters": [
+    "15",
+    "250",
+    "100",
+    "40"
+  ],
+  "photo_placements": [
+    [
+      "hero-bg",
+      "DH Construction Villa"
+    ],
+    [
+      "hv-main",
+      "Modern interior"
+    ],
+    [
+      "hv-accent",
+      "Interior detail"
+    ],
+    [
+      "about-img about-img-tall",
+      "Construction site"
+    ],
+    [
+      "about-img about-img-short",
+      "Living room"
+    ],
+    [
+      "about-img about-img-short",
+      "Kitchen"
+    ],
+    [
+      "svc-card-img",
+      "Concrete building frame under construction"
+    ],
+    [
+      "svc-card-img",
+      "Workstations beneath exposed building services in an office"
+    ],
+    [
+      "svc-card-img",
+      "Room undergoing renovation with exposed brick and plaster"
+    ],
+    [
+      "svc-card-img",
+      "Furnished living room with coordinated finishes"
+    ],
+    [
+      "svc-card-img",
+      "Carpenter hand-planing a wooden cabinet"
+    ],
+    [
+      "svc-card-img",
+      "Glass meeting-room partitions in a workplace"
+    ],
+    [
+      "svc-card-img",
+      "Installer fitting a wood-look floor plank"
+    ],
+    [
+      "svc-card-img",
+      "Painter applying an even finish to an interior wall"
+    ],
+    [
+      "proj-img",
+      "Illustration: Luxury villa"
+    ],
+    [
+      "proj-img",
+      "Illustration: Office interior"
+    ],
+    [
+      "proj-img",
+      "Illustration: Apartment interior"
+    ],
+    [
+      "col-md-4 gal-item",
+      "Illustration: False ceiling work"
+    ],
+    [
+      "col-md-4 gal-item",
+      "Illustration: Living room"
+    ],
+    [
+      "col-md-4 gal-item",
+      "Illustration: Vinyl floor"
+    ],
+    [
+      "col-md-4 gal-item",
+      "Illustration: Bedroom interior"
+    ],
+    [
+      "col-md-4 gal-item",
+      "Illustration: Ceiling lights"
+    ],
+    [
+      "col-md-4 gal-item",
+      "Illustration: Flooring"
+    ],
+    [
+      "testi-author",
+      "Client"
+    ],
+    [
+      "testi-author",
+      "Client"
+    ],
+    [
+      "testi-author",
+      "Client"
+    ]
+  ]
+}

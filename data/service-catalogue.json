@@ -1,0 +1,555 @@
+{
+  "construction": {
+    "name": "Construction",
+    "page": "Buliding_Construction.html",
+    "title": "From the ground up",
+    "intro": "Plan the building around the people who will use it. Explore the work from the first foundation through the frame, envelope and interfaces with the interior trades.",
+    "focus": "Building types and civil works",
+    "method": [
+      "Brief and site constraints",
+      "Set out levels and coordinate drawings",
+      "Sequence foundations, frame and enclosure",
+      "Review openings and finishing interfaces"
+    ],
+    "related": [
+      "renovation",
+      "office",
+      "interiors"
+    ],
+    "items": [
+      {
+        "name": "Individual Home Construction",
+        "description": "Plan the footprint, room connections and services around everyday family routines, site access and available light.",
+        "alt": "Detached family home facing a small planted forecourt"
+      },
+      {
+        "name": "Villa Construction",
+        "description": "Coordinate courtyards, terraces and larger spans with the structure so indoor and outdoor rooms work together.",
+        "alt": "Villa with a shaded veranda and garden"
+      },
+      {
+        "name": "Apartment Construction",
+        "description": "Resolve repeated floor plans, shared circulation, service shafts and common areas alongside the structural layout.",
+        "alt": "Stacked balconies on a residential apartment block"
+      },
+      {
+        "name": "Commercial Building Construction",
+        "description": "Coordinate access, loading, service routes and clear internal space around the intended business use.",
+        "alt": "Street-facing commercial building with shopfront glazing"
+      },
+      {
+        "name": "Office Building Construction",
+        "description": "Plan floor plates, cores and service risers with future workspace layouts and tenant access in mind.",
+        "alt": "Glazed office frontage and entrance"
+      },
+      {
+        "name": "Foundations and Civil Works",
+        "description": "Coordinate levels, excavation, drainage interfaces and foundations against the surveyed site and project engineer’s drawings.",
+        "alt": "Excavated base with foundation reinforcement"
+      },
+      {
+        "name": "Structural Frame and Masonry",
+        "description": "Set out the frame, wall lines, openings and service penetrations together before the walls are closed.",
+        "alt": "Exposed concrete frame with brick infill walls"
+      },
+      {
+        "name": "Building Extensions",
+        "description": "Check the junction with the existing building, access during work and the proposed load path before finalizing the scope.",
+        "alt": "New masonry meeting an existing exterior wall"
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I bring to the first discussion?",
+        "answer": "A site location, approximate plot size, intended use and any existing drawings help define the brief."
+      },
+      {
+        "question": "Can part of a building stay occupied during an extension?",
+        "answer": "That depends on access, temporary separation and the engineer’s assessment of the existing structure. Raise occupancy requirements at the survey."
+      }
+    ]
+  },
+  "office": {
+    "name": "Office Infrastructure",
+    "page": "Infrastructure.html",
+    "title": "A workplace that fits the work",
+    "intro": "Bring the fit-out trades into one coordinated brief, from power and network points to partitions and workstations. Start with team size, circulation and the way each room will be used.",
+    "focus": "Work zones and building services",
+    "method": [
+      "Map occupancy and room functions",
+      "Coordinate ceiling, floor and service routes",
+      "Sequence trades and furniture installation",
+      "Review connectivity and access for maintenance"
+    ],
+    "related": [
+      "partitions",
+      "carpentry",
+      "vinyl"
+    ],
+    "items": [
+      {
+        "name": "Complete Office Fit-Out",
+        "description": "Align the space plan, finishes, services and furniture around an agreed workplace brief and handover sequence.",
+        "alt": "Furnished open-plan office with integrated ceiling services"
+      },
+      {
+        "name": "Workstation and Open-Office Setup",
+        "description": "Size desk clusters and aisles together, with power and data outlets positioned for actual seating layouts.",
+        "alt": "Shared desk benches and circulation aisles"
+      },
+      {
+        "name": "Reception and Conference Room Setup",
+        "description": "Coordinate visitor arrival, meeting furniture, screen positions, lighting and cable access.",
+        "alt": "Glazed conference room beside an office reception"
+      },
+      {
+        "name": "False Ceiling and Lighting",
+        "description": "Plan the ceiling grid, fixtures and access panels around ducts, partitions and maintenance routes.",
+        "alt": "Suspended office ceiling with recessed lighting"
+      },
+      {
+        "name": "Electrical Infrastructure",
+        "description": "Identify equipment loads and outlet locations for coordination with the project’s electrical professionals.",
+        "alt": "Wall-mounted electrical distribution enclosure"
+      },
+      {
+        "name": "Data and Network Cabling",
+        "description": "Map rack locations, cable pathways and desk outlets before closing ceilings or fixing furniture.",
+        "alt": "Network rack with organized patch cables"
+      },
+      {
+        "name": "Partition Installation",
+        "description": "Set out meeting rooms and enclosed work zones with door swings, service routes and privacy in mind.",
+        "alt": "Partition framing set out inside an office"
+      },
+      {
+        "name": "Flooring Coordination",
+        "description": "Match laying sequences and floor levels to partition lines, door clearances and furniture installation.",
+        "alt": "Transition between two office floor finishes"
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the office must stay open?",
+        "answer": "Identify occupied zones, working hours and essential connections so the team can discuss a phased scope before work begins."
+      }
+    ]
+  },
+  "renovation": {
+    "name": "Renovation",
+    "page": "Building_rennovation.html",
+    "title": "Give an existing space a new purpose",
+    "intro": "Start with what can stay. A renovation brief records the condition of the property, the parts worth retaining and the sequence needed to make the change practical.",
+    "focus": "Room-by-room renovation scope",
+    "method": [
+      "Survey the existing condition",
+      "Mark retained elements and access needs",
+      "Agree strip-out and installation stages",
+      "Review junctions, finishes and fittings"
+    ],
+    "related": [
+      "construction",
+      "interiors",
+      "painting"
+    ],
+    "items": [
+      {
+        "name": "Complete Home Renovation",
+        "description": "Coordinate improvements across rooms while identifying furniture, structure and finishes to retain.",
+        "alt": "Existing house interior opened up for refurbishment"
+      },
+      {
+        "name": "Office Renovation",
+        "description": "Rework meeting, desk and circulation areas around existing services and the needs of an occupied workplace.",
+        "alt": "Office being reconfigured around existing columns"
+      },
+      {
+        "name": "Commercial Space Renovation",
+        "description": "Adapt customer areas, back-of-house rooms and access routes to a changing business layout.",
+        "alt": "Retail interior undergoing refurbishment"
+      },
+      {
+        "name": "Kitchen Renovation",
+        "description": "Resolve appliance locations, counter heights, plumbing points and cabinetry before removing existing finishes.",
+        "alt": "Kitchen cabinets and work surfaces being refitted"
+      },
+      {
+        "name": "Bathroom Renovation",
+        "description": "Review drainage positions, wet-area finishes, ventilation and access to fittings as one scope.",
+        "alt": "Bathroom with tile work in progress"
+      },
+      {
+        "name": "Flooring and Ceiling Renovation",
+        "description": "Check substrate levels, door clearances and overhead service access before selecting replacement finishes.",
+        "alt": "Room with flooring and ceiling work in progress"
+      },
+      {
+        "name": "Doors, Windows and Finish Upgrades",
+        "description": "Survey existing openings and frame conditions so replacements meet adjacent floors and walls cleanly.",
+        "alt": "Door and window frames being renewed"
+      },
+      {
+        "name": "Building Restoration and Structural Alterations",
+        "description": "Document existing fabric and defects. Structural changes depend on assessment and drawings from an appropriate engineer.",
+        "alt": "Existing masonry building under restoration"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which elements can be retained?",
+        "answer": "Note the items you want to keep before the survey. Their condition, dimensions and interfaces determine whether they can be reused."
+      }
+    ]
+  },
+  "interiors": {
+    "name": "Interior Design",
+    "page": "interior_designs.html",
+    "title": "Rooms designed around daily life",
+    "intro": "Develop a clear relationship between layout, light, materials and storage. A measured design brief helps decisions about furniture and finishes carry through to installation.",
+    "focus": "Design decisions and deliverables",
+    "method": [
+      "Measure and map daily routines",
+      "Compare layout and storage options",
+      "Coordinate lighting and finishes",
+      "Agree drawings and material samples"
+    ],
+    "related": [
+      "carpentry",
+      "office",
+      "painting"
+    ],
+    "items": [
+      {
+        "name": "Residential Interior Design",
+        "description": "Arrange living, sleeping and storage areas around everyday use, available daylight and existing furniture.",
+        "alt": "Furnished living room with wood finishes and natural light"
+      },
+      {
+        "name": "Office Interior Design",
+        "description": "Balance focused work, collaboration and visitor movement through a coordinated workplace layout.",
+        "alt": "Workplace interior with desks and daylight"
+      },
+      {
+        "name": "Commercial Interior Design",
+        "description": "Plan customer circulation, display areas and service points around the way the business operates.",
+        "alt": "Retail showroom with display lighting"
+      },
+      {
+        "name": "Space Planning",
+        "description": "Test furniture footprints, clear paths and door swings on a measured plan before committing to finishes.",
+        "alt": "Physical scale model showing room and furniture layout"
+      },
+      {
+        "name": "Modular Kitchen Design",
+        "description": "Coordinate preparation, cooking and washing zones with appliance sizes and cabinet modules.",
+        "alt": "Fitted modular kitchen with countertop workspace"
+      },
+      {
+        "name": "Wardrobe and Built-In Storage Design",
+        "description": "Allocate hanging, drawer and shelf space to actual belongings and available wall depth.",
+        "alt": "Built-in wardrobe within a wall recess"
+      },
+      {
+        "name": "Ceiling and Lighting Design",
+        "description": "Layer task and ambient light while coordinating ceiling details, switches and fixture positions.",
+        "alt": "Layered lighting in a residential ceiling"
+      },
+      {
+        "name": "Material and Finish Selection",
+        "description": "Compare physical samples in the room’s lighting and check how adjoining surfaces meet.",
+        "alt": "Wood, stone and laminate finish samples"
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does design relate to fabrication?",
+        "answer": "Layouts and finish selections define the intended result. Agree which measured drawings, samples and installation tasks are included before fabrication."
+      }
+    ]
+  },
+  "carpentry": {
+    "name": "Carpentry",
+    "page": "Carpentry.html",
+    "title": "Made to fit, down to the joint",
+    "intro": "A fitted piece starts with a measured opening and a clear purpose. Discuss what it must hold, how it should open and how its surfaces meet the room.",
+    "focus": "Fitted furniture and joinery",
+    "method": [
+      "Measure the opening and obstructions",
+      "Agree internal divisions, hardware and samples",
+      "Fabricate and check the fit",
+      "Align fronts, edges and moving parts"
+    ],
+    "related": [
+      "interiors",
+      "partitions",
+      "office"
+    ],
+    "items": [
+      {
+        "name": "Kitchen Cabinets",
+        "description": "Plan carcasses, drawers and shutters around appliances, service access and the working height of the counter.",
+        "alt": "Open cabinet drawers showing joinery and storage"
+      },
+      {
+        "name": "Wardrobes",
+        "description": "Set hanging heights, shelf depths and sliding or hinged fronts to suit the room and its storage needs.",
+        "alt": "Full-height fitted timber wardrobe"
+      },
+      {
+        "name": "Built-In Storage and Media Units",
+        "description": "Conceal cables and allow equipment ventilation while keeping sockets and maintenance points accessible.",
+        "alt": "Built-in media cabinet and wall shelving"
+      },
+      {
+        "name": "Custom Furniture",
+        "description": "Develop tables, benches or freestanding pieces around their intended load, reach and surrounding space.",
+        "alt": "Custom timber dining table"
+      },
+      {
+        "name": "Office Desks and Workstations",
+        "description": "Coordinate desk modules, cable routes, legroom and shared storage with the workplace layout.",
+        "alt": "Wooden workstation with integrated drawers"
+      },
+      {
+        "name": "Doors and Frames",
+        "description": "Measure openings and floor clearances, then coordinate frames, hinges, latches and adjoining trim.",
+        "alt": "Detail of a timber door frame"
+      },
+      {
+        "name": "Bespoke Woodwork",
+        "description": "Resolve unusual profiles, junctions and finishes through sample details before the final piece is assembled.",
+        "alt": "Curved wooden joinery with a shaped edge"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which dimensions are useful for an enquiry?",
+        "answer": "Share approximate width, height and depth with units. Mention skirtings, sockets and nearby doors. Final dimensions need a site measurement."
+      },
+      {
+        "question": "Can the finish match existing furniture?",
+        "answer": "Provide a reference image or physical sample. Compare finish samples under the room’s own lighting before choosing."
+      },
+      {
+        "question": "What should I decide about hardware?",
+        "answer": "Consider how often the piece opens, how far it must travel and who will use it. Hardware selection follows the measured design."
+      }
+    ]
+  },
+  "partitions": {
+    "name": "Partitions",
+    "page": "Glass.html",
+    "title": "Define space without losing its character",
+    "intro": "Choose a divider around sightlines, privacy, access and future changes. The junctions at the floor, ceiling and doors matter as much as the panel material.",
+    "focus": "Partition systems and applications",
+    "method": [
+      "Mark the room lines and doors",
+      "Agree framing, infill and privacy needs",
+      "Coordinate head and floor fixings",
+      "Check movement, alignment and access"
+    ],
+    "related": [
+      "office",
+      "carpentry",
+      "interiors"
+    ],
+    "items": [
+      {
+        "name": "Frameless Glass Partitions",
+        "description": "Create visual continuity between rooms with minimal visible framing and carefully coordinated door fittings.",
+        "alt": "Clear frameless glass room divider"
+      },
+      {
+        "name": "Aluminium-Framed Glass Partitions",
+        "description": "Frame individual glass panels to define room divisions and coordinate doors and junctions.",
+        "alt": "Aluminium profiles framing glazed office panels"
+      },
+      {
+        "name": "Sliding Glass Partitions",
+        "description": "Plan panel travel, track position and clear opening where a hinged door would take up useful space.",
+        "alt": "Glazed sliding partition and track"
+      },
+      {
+        "name": "Gypsum Board Partitions",
+        "description": "Form opaque internal walls around a framed cavity, allowing for service routes and fixing points.",
+        "alt": "Board partition during installation"
+      },
+      {
+        "name": "Acoustic Partition Systems",
+        "description": "Discuss speech privacy and the complete assembly, including doors, seals and adjoining ceilings.",
+        "alt": "Insulation inside a partition cavity"
+      },
+      {
+        "name": "Demountable Modular Partitions",
+        "description": "Use coordinated panel modules where room boundaries may need to be moved later.",
+        "alt": "Modular internal wall panels"
+      },
+      {
+        "name": "Wooden Partitions",
+        "description": "Select slat spacing or solid infill to balance visual screening, daylight and finish continuity.",
+        "alt": "Vertical timber slats dividing two spaces"
+      },
+      {
+        "name": "Office Cubicle Partitions",
+        "description": "Define desk areas with screens sized around sightlines, shared services and team interaction.",
+        "alt": "Low screens dividing office desks"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which system works for a room that may change?",
+        "answer": "Discuss demountable modules, floor connections and how doors are integrated. Reuse depends on the chosen system and the next layout."
+      }
+    ]
+  },
+  "vinyl": {
+    "name": "Vinyl Flooring",
+    "page": "Vinyl_Flooring.html",
+    "title": "A floor starts beneath the finish",
+    "intro": "Choose a vinyl floor by its substrate, traffic and transitions as well as its appearance. A suitable installation method begins with the condition of the existing floor.",
+    "focus": "Floor formats, preparation and details",
+    "method": [
+      "Inspect the substrate and moisture conditions",
+      "Choose format and laying direction",
+      "Plan joins and prepare the base",
+      "Lay, finish edges and review care guidance"
+    ],
+    "related": [
+      "renovation",
+      "office",
+      "interiors"
+    ],
+    "items": [
+      {
+        "name": "Vinyl Sheet Flooring",
+        "description": "Plan roll direction and seam locations around the room shape, doorways and edges.",
+        "alt": "Vinyl sheet being unrolled across a floor"
+      },
+      {
+        "name": "Glue-Down Vinyl Planks",
+        "description": "Set out staggered plank rows on a prepared substrate and follow the specified adhesive system.",
+        "alt": "Wood-look plank beside a prepared adhesive bed"
+      },
+      {
+        "name": "Luxury Vinyl Tiles (LVT)",
+        "description": "Use modular tiles for stone or patterned layouts, with cuts and alignment planned at visible edges.",
+        "alt": "Stone-look modular vinyl tiles"
+      },
+      {
+        "name": "Rigid-Core Click Flooring (SPC)",
+        "description": "Coordinate the click system, perimeter detailing and thresholds with the selected manufacturer’s instructions.",
+        "alt": "Interlocking edge of a rigid-core plank"
+      },
+      {
+        "name": "Commercial Vinyl Flooring",
+        "description": "Choose a format and maintenance plan around traffic, furniture movement and access during installation.",
+        "alt": "Finished vinyl floor in a commercial passage"
+      },
+      {
+        "name": "Residential Vinyl Flooring",
+        "description": "Compare finish, comfort and room-to-room transitions under the lighting and use of the home.",
+        "alt": "Wood-look flooring in a residential room"
+      },
+      {
+        "name": "Substrate Preparation",
+        "description": "Inspect levels, cracks, cleanliness and moisture before choosing a preparation method compatible with the floor system.",
+        "alt": "Subfloor being leveled before laying"
+      },
+      {
+        "name": "Flooring Edges, Transitions and Skirtings",
+        "description": "Resolve level changes, doorways and exposed edges so adjoining surfaces meet cleanly.",
+        "alt": "Finished threshold joining adjacent floor coverings"
+      },
+      {
+        "name": "Self-Adhesive Vinyl Flooring",
+        "description": "Check that the existing base is smooth, dry and suitable for the selected self-adhesive product.",
+        "alt": "Backing being peeled from a self-adhesive tile"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can vinyl go over an existing floor?",
+        "answer": "It depends on the condition, level, adhesion and moisture of the existing base. Tell us what is installed and which rooms are involved."
+      },
+      {
+        "question": "Is SPC the same as glue-down vinyl?",
+        "answer": "SPC describes a rigid-core product. Glue-down describes an installation method. Check the specific product and its substrate requirements."
+      },
+      {
+        "question": "How should I describe the area?",
+        "answer": "Give the approximate square footage, room use and any changes in floor level. Include thresholds and fixed furniture in the discussion."
+      }
+    ]
+  },
+  "painting": {
+    "name": "Painting & Finishing",
+    "page": "falseceling.html",
+    "title": "Finish the surface, not just the colour",
+    "intro": "Surface condition, preparation and light all affect the finish you see. Compare paint systems and textures alongside the existing ceiling and painting estimator.",
+    "focus": "Preparation, paint systems and finishes",
+    "method": [
+      "Inspect the surface and exposure",
+      "Agree preparation and a sample finish",
+      "Sequence primer and compatible coats",
+      "Review coverage and touch-up access"
+    ],
+    "related": [
+      "renovation",
+      "interiors",
+      "office"
+    ],
+    "items": [
+      {
+        "name": "Interior Wall and Ceiling Painting",
+        "description": "Review lighting and surface condition before selecting a sheen for walls, ceilings and their junctions.",
+        "alt": "Interior wall and ceiling with a fresh paint finish"
+      },
+      {
+        "name": "Exterior Painting",
+        "description": "Assess exposure, access and weathering to choose preparation and a compatible exterior finish.",
+        "alt": "Exterior wall under preparation beside scaffolding"
+      },
+      {
+        "name": "Office Painting",
+        "description": "Plan work zones around furniture, equipment and occupancy so each space can be prepared and finished in sequence.",
+        "alt": "Office room being prepared for painting"
+      },
+      {
+        "name": "Commercial Painting",
+        "description": "Coordinate the finish across customer areas, circulation routes and back-of-house surfaces.",
+        "alt": "Retail interior with newly finished walls"
+      },
+      {
+        "name": "Wall Putty and Surface Preparation",
+        "description": "Assess loose paint, uneven areas and repairs before smoothing and preparing the surface for primer.",
+        "alt": "Partially smoothed wall surface"
+      },
+      {
+        "name": "Primer and Painting Systems",
+        "description": "Match the primer and subsequent coats to the substrate and the chosen product’s guidance.",
+        "alt": "Roller applying primer to a prepared wall"
+      },
+      {
+        "name": "Texture Painting",
+        "description": "Compare texture scale and sample panels in the actual light before applying the finish across a larger wall.",
+        "alt": "Close view of a textured wall finish"
+      },
+      {
+        "name": "Decorative and Metallic Finishes",
+        "description": "Agree the direction of application and reflectivity on a sample because the appearance shifts with light.",
+        "alt": "Reflective decorative metallic wall treatment"
+      },
+      {
+        "name": "Protective and Waterproof Coatings",
+        "description": "Identify the substrate and source of exposure first. Select a compatible coating and detail junctions for the specific application.",
+        "alt": "Protective coating being applied to a terrace surface"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can a coating solve damp patches?",
+        "answer": "The source of moisture needs to be identified first. A decorative coat alone will not correct a leak or substrate defect."
+      }
+    ]
+  }
+}

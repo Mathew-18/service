@@ -1,0 +1,128 @@
+.foot {
+        background: var(--dark);
+        color: rgba(255, 255, 255, 0.65);
+      }
+      .foot-brand {
+        font-family: var(--heading);
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 18px;
+        display: inline-block;
+      }
+      .foot-brand b {
+        color: var(--primary-light);
+        font-weight: 800;
+      }
+      .foot p {
+        color: rgba(255, 255, 255, 0.55);
+        font-size: 0.9rem;
+      }
+      .foot h5 {
+        font-family: var(--body);
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--white);
+        margin-bottom: 22px;
+        position: relative;
+        padding-bottom: 12px;
+      }
+      .foot h5::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 30px;
+        height: 3px;
+        background: var(--gradient);
+        border-radius: 10px;
+      }
+      .foot-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .foot-links li {
+        margin-bottom: 10px;
+      }
+      .foot-links a {
+        color: rgba(255, 255, 255, 0.55);
+        font-size: 0.88rem;
+        transition: all 0.3s var(--ease);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .foot-links a:hover {
+        color: var(--primary-light);
+        padding-left: 5px;
+      }
+      .foot-soc {
+        display: flex;
+        gap: 10px;
+        margin-top: 22px;
+      }
+      .foot-soc :is(a, span) {
+        width: 40px;
+        height: 40px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.95rem;
+        transition: all 0.3s var(--ease);
+      }
+      .foot-soc :is(a, span):hover {
+        background: var(--gradient);
+        border-color: transparent;
+        color: var(--white);
+        transform: translateY(-3px);
+      }
+      .foot-bot {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 24px 0;
+        margin-top: 55px;
+      }
+      .foot-bot p {
+        font-size: 0.82rem;
+        margin-bottom: 0;
+      }
+
+/* Home preview uses the original Poppins navigation and Playfair footer mark. */
+html, body { overflow-x: clip; }
+.dh-header { position: sticky; top: 0; }
+.dh-header .dh-nav-link {
+  color: var(--text); font: 500 .88rem/1.5 var(--body); letter-spacing: .3px;
+  padding: 8px 20px; background: transparent; border-radius: 0;
+}
+.dh-header .dh-nav-link:is(:hover,:focus-visible,[data-dh-active]),
+.dh-header .dh-services[open] summary { background: transparent; color: var(--primary); }
+.dh-header .dh-nav-link::after, .dh-header .dh-indicator,
+.dh-header [data-dh-active]:not(:has(.dh-indicator))::before {
+  content: ""; position: absolute; inset: auto 20px 2px;
+  height: 2px; width: auto; border-radius: 2px; background: var(--gradient);
+}
+.dh-header .dh-nav-link::after { transform: scaleX(0); transition: transform .3s var(--ease); }
+.dh-header .dh-nav-link:not([data-dh-active]):is(:hover,:focus-visible)::after,
+.dh-header details[open] summary:not([data-dh-active])::after { transform: scaleX(1); }
+.dh-header .dh-menu a.dh-quote {
+  position: relative; isolation: isolate; overflow: hidden; z-index: 0;
+  padding: 10px 24px; border: 0; border-radius: 99px;
+  background: var(--gradient); color: white; font: 600 .85rem/1.5 var(--body);
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.dh-quote::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--primary-dark); transform: scaleX(0); transform-origin: right;
+  transition: transform .4s var(--ease);
+}
+.dh-quote:is(:hover,:focus-visible)::before { transform: scaleX(1); transform-origin: left; }
+.dh-header .dh-quote:is(:hover,:focus-visible) { transform: translateY(-2px); box-shadow: 0 6px 18px #2e7d3240; }
+.foot a:focus-visible { outline: 2px solid var(--primary-light); outline-offset: 3px; }
+.foot-links a:focus-visible { color: var(--primary-light); padding-left: 5px; }
+.foot-soc a:focus-visible { background: var(--gradient); color: white; transform: translateY(-3px); }
+@media (max-width: 991px) {
+  .dh-header .dh-menu > li > .dh-nav-link, .dh-header .dh-services summary { width: fit-content; gap: 8px; }
+}
